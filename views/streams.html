@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Streams</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="box">
+    <h1> Streams</h1>
+
+    <h3>Readable</h3>
+    <a href="/read">Read File</a>
+
+    <h3>Writable</h3>
+    <form method="POST" action="/write">
+        <input name="text" placeholder="Enter text..." />
+        <button>Save</button>
+    </form>
+
+    <h3>Transform</h3>
+    <a href="/transform">Uppercase</a>
+
+    <h3>Duplex</h3>
+    <form method="POST" action="/duplex">
+        <input name="text" placeholder="Echo..." />
+        <button>Send</button>
+    </form>
+
+    <a href="/">⬅ Back Home</a>
+</div>
+
+</body>
+</html>
